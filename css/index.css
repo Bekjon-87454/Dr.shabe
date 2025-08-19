@@ -1,0 +1,104 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 40px;
+    padding-bottom: 70px;
+}
+
+.header_ {
+    width: 1535px;
+}
+.pages {
+    display: flex;
+    font-size: 10px;
+    gap: 20px;
+    cursor: pointer;
+}
+.pages_home {
+    color: #0360D9;
+    border-bottom: #0360D9 1px solid;
+}
+
+
+.Log_In {
+    color: #0360D9;
+    background-color: aquamarine;
+    border: 2px solid #0360D9;
+    padding: 10px;
+    width: 100px;
+    border-radius: 30px;
+}
+
+.Sign_In {
+    color: #ffff;
+    border: none;
+    background-color: #0360D9;
+    padding: 10px;
+    width: 100px;
+    border-radius: 30px;
+}
+
+.section_№1 {
+    padding-left: 150px;
+    padding-right: 150px;
+    width: 1535px;
+    background-color: aquamarine;
+}
+
+.Favarite_Doctor {
+    display: flex;
+    flex-direction: column;
+}
+
+.Search_your_Doctor {
+    font-size: 50px;
+    width: 500px;
+}
+.Search_Lorem {
+    width: 300px;
+}
+.Doctor_Author{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 600px;
+    margin-top: 100px;
+    border-radius: 100px;
+    padding: 20px;
+    background-color: white;
+}
+.Search_logo{
+    background-color: #0360D9;
+    padding: 20px;
+    border: none;
+    border-radius: 50px;
+}
+.our_award{
+    margin-left: -150px;
+    width: 1535px;
+    gap: 50px;
+    color: white;
+    padding: 15px;
+    font-size: 25px;
+    margin-top: 100px;
+    padding-left: 150px;
+    display: flex;
+    background-color: #0D2B46;
+}
+.nombers{
+    padding-left: 10px;
+}
+.award_nomber{
+    font-size: 15px;
+}
